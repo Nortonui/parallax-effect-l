@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel ="stylesheet" href ="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <img src="images/1.png" alt="image1" id="one">
+            <img src="images/2.png" alt="image2" id ="two">
+            <img src="images/3.png" alt="image3" id ="three">
+            <img src="images/4.png" alt="image4" id="four">
+            <img src="images/5.png" alt="image5" id="five">
+        
+        </div>
+
+
+    </header>
+
+
+    <main>
+        <section>
+            <h2>
+                I am Norton 
+            </h2>
+            <h1>
+                Trying To Be Proffessional Designer
+            </h1>
+            <div class ="text-container">
+               <div >
+                <p>A professional designer paragraph should clearly communicate your core skills, design philosophy, and value proposition. It highlights your ability to blend creative vision with strategic problem-solving to deliver measurable results</p>
+                
+              </div>
+                <p>  "I am a versatile graphic designer passionate about translating complex ideas into compelling visual narratives. With expertise in branding, digital media, and print design, I focus on creating intuitive, user-centered experiences that elevate brand identity and drive engagement. I thrive in collaborative environments, continuously exploring new design trends to deliver innovative and impactful solutions."</p>
+            </div>
+        </section>
+        <script>
+            const one = document.getElementById("one");
+            const two = document.getElementById("two");
+            const three = document.getElementById("three");
+            const four = document.getElementById("four");
+            const five = document.getElementById("five");
+
+            document.addEventListener("scroll", () =>{
+                let value = window.scrollY;
+
+                two.style.right = -value*0.8 + "px";
+                three.style.bottom = -value*0.4 + "px";
+                four.style.bottom = -value*0.6 + "px";
+                five.style.bottom + -value*0.5 + "px";
+
+
+            })
+
+
+        </script>
+
+    </main>
+</body>
+</html>
